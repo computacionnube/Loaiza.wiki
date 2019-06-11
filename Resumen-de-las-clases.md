@@ -56,7 +56,7 @@ ToString
 Devuelve un objeto String que contiene el nombre del objeto Component, en caso de que exista. Este método no debe reemplazarse. (Se hereda de Component).
 
  
-                                    Cuadros de Dialogo
+                                             Cuadros de Dialogo
 
 Un cuadro de dialogo puede usarse para mostrar información textual y permitir a los usuarios tomar decisiones con los botones.
  
@@ -90,10 +90,12 @@ Advertencia = El cuadro de mensaje muestra un icono de advertencia.
 Información = El cuadro de mensaje muestra un icono de información.
 
  
-                                          Base de Datos
+                                                   Base de Datos
 
 Es un conjunto estructurado de datos que representa entidades y sus interrelaciones además almacena datos con un propósito específico.
+
 Database Management System (DBMS):
+
 En un DBMS una base de datos es un sistema de archivos electrónico. 
 
 Tipos de bases de datos

@@ -55,8 +55,7 @@ Activa el control.
 ToString
 Devuelve un objeto String que contiene el nombre del objeto Component, en caso de que exista. Este método no debe reemplazarse. (Se hereda de Component).
 
- 
-                                             # Cuadros de Dialogo
+                                             Cuadros de Dialogo
 
 Un cuadro de dialogo puede usarse para mostrar información textual y permitir a los usuarios tomar decisiones con los botones.
  
@@ -89,8 +88,7 @@ Error = El cuadro de mensaje muestra un icono de error.
 Advertencia = El cuadro de mensaje muestra un icono de advertencia.
 Información = El cuadro de mensaje muestra un icono de información.
 
- 
-                                                   # Base de Datos
+                                                   Base de Datos
 
 Es un conjunto estructurado de datos que representa entidades y sus interrelaciones además almacena datos con un propósito específico.
 

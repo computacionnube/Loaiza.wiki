@@ -1,10 +1,10 @@
-DataGridView
+                                                   DataGridView
  
 Con el DataGridView se puede visualizar y editar datos tabulares de diferentes tipos de fuentes de datos, mostrándolo en una tabla además puede mostrar vistas de solo lectura de una pequeña cantidad de datos, o puede ampliarlo para mostrar vistas editables de conjuntos de datos muy grandes.
 El DataGridView se compone básicamente de filas y columnas. Además, cada columna tiene su encabezado, donde se puede cambiar el texto del encabezado. El texto del encabezado se puede cambiar en el diseñador. También se puede cambiar mediante programación. Las barras de desplazamiento verticales y horizontales aparecen automáticamente cada vez que se necesitan. Las barras de desplazamiento se utilizan para desplazarse por las páginas para ver más contenido.
 PRINCIPALES PROPIEDADES
 
-	ACCESIBILIDAD
+* ACCESIBILIDAD
 AccessibleDescription
 Obtiene o establece la descripción del control que las aplicaciones cliente de accesibilidad utilizan. 
 AccessibleName
@@ -12,7 +12,7 @@ Obtiene o establece el nombre del control que las aplicaciones cliente de accesi
 AccessibleRole
 Obtiene o establece el rol accesible del control. 
 
-	APARIENCIA
+* APARIENCIA
 BackgroundColor
 Obtiene o establece el color de fondo de DataGridView.
 
@@ -29,7 +29,7 @@ Obtiene o establece el estilo predeterminado de la celda para ser aplicado a las
 GridColor
 Obtiene o establece el color de las líneas de cuadrícula que separan las celdas de DataGridView.
 
-	DISEÑO
+* DISEÑO
 Name
 Obtiene o establece el nombre del control. 
 Location
@@ -41,7 +41,7 @@ Obtiene o establece el ancho, en píxeles, de la columna que contiene los encabe
 ScrollBars
 Obtiene o establece el tipo de barras de desplazamiento para mostrar del control de DataGridView .
 
-PRINCIPALES METODOS
+* PRINCIPALES METODOS
 DisplayedColumnCount
 Devuelve el número de columnas presentadas al usuario.
 DisplayedRowCount
@@ -56,7 +56,7 @@ ToString
 Devuelve un objeto String que contiene el nombre del objeto Component, en caso de que exista. Este método no debe reemplazarse. (Se hereda de Component).
 
  
-Cuadros de Dialogo
+                                                 Cuadros de Dialogo
 Un cuadro de dialogo puede usarse para mostrar información textual y permitir a los usuarios tomar decisiones con los botones.
  
 Para formar el cuadro de dialogo se utiliza la siguiente línea de código:
@@ -75,19 +75,21 @@ MessageBoxButtons.YesNoCancel: Mensaje con botones Si y No
 MessageBoxIcon.Exclamation: Menaje de exclamación
 MessageBoxIcon.Question: Mensaje de interrogación
 MessageBoxIcon.Error: Mensaje de error
+
 Opciones de MessageBoxIcons
-Ninguno	No se muestra ningún icono.
-Mano	El cuadro de mensaje muestra un icono de mano.
-Pregunta	El cuadro de mensaje muestra un icono de signo de interrogación.
-Exclamación	El cuadro de mensaje muestra un icono de signo de exclamación.
-Asterisco	El cuadro de mensaje muestra un icono de asterisco.
+
+Ninguno = No se muestra ningún icono.
+Mano = El cuadro de mensaje muestra un icono de mano.
+Pregunta = El cuadro de mensaje muestra un icono de signo de interrogación.
+Exclamación = El cuadro de mensaje muestra un icono de signo de exclamación.
+Asterisco = El cuadro de mensaje muestra un icono de asterisco.
 Icon.
-Error	El cuadro de mensaje muestra un icono de error.
-Advertencia	El cuadro de mensaje muestra un icono de advertencia.
-Información	El cuadro de mensaje muestra un icono de información.
+Error = El cuadro de mensaje muestra un icono de error.
+Advertencia = El cuadro de mensaje muestra un icono de advertencia.
+Información = El cuadro de mensaje muestra un icono de información.
 
  
-Base de Datos
+                                                       Base de Datos
 
 Es un conjunto estructurado de datos que representa entidades y sus interrelaciones además almacena datos con un propósito específico.
 Database Management System (DBMS):
@@ -101,21 +103,22 @@ Bases de datos estáticas  Almacenar datos históricos que posteriormente se pue
 Bases de datos dinámicas
 Los datos almacenados se modifican con el tiempo.
 Actores
-•	Administradores de la Base de Datos (DBA):
-•	Son responsables de:
-•	Autorizar el acceso a la BD
-•	Coordinar y monitorear su uso
-•	Diseñadores de la Base de Datos:
-•	Son responsables de:
-•	Identificar los datos que van a ser almacenados
-•	Elegir las estructuras adecuadas para representar y almacenar estos datos
-•	Usuarios finales:
-•	Son las personas cuyo trabajo requiere acceso a la BD
-•	Analistas de Sistemas:
-•	Determinan los requerimientos de los usuarios finales
-•	Desarrolladores:
-•	Implementan estas especificaciones como programas
-Sistema de gestión de Bases de Datos (SGBD)
+• Administradores de la Base de Datos (DBA):
+• Son responsables de:
+• Autorizar el acceso a la BD
+• Coordinar y monitorear su uso
+• Diseñadores de la Base de Datos:
+• Son responsables de:
+• Identificar los datos que van a ser almacenados
+• Elegir las estructuras adecuadas para representar y almacenar estos datos
+• Usuarios finales:
+• Son las personas cuyo trabajo requiere acceso a la BD
+• Analistas de Sistemas:
+• Determinan los requerimientos de los usuarios finales
+• Desarrolladores:
+• Implementan estas especificaciones como programas
+
+                                        Sistema de gestión de Bases de Datos (SGBD)
  
 Un SGBD permite el almacenamiento, manipulación y consulta de datos pertenecientes a una base de datos organizada en uno o varios ficheros.
 El lenguaje conceptual del sistema de gestión permite abordar de manera todas las tareas para el mantenimiento y explotación del sistema de gestión.

@@ -1,4 +1,4 @@
-                                                   DataGridView
+                                        DataGridView
  
 Con el DataGridView se puede visualizar y editar datos tabulares de diferentes tipos de fuentes de datos, mostrándolo en una tabla además puede mostrar vistas de solo lectura de una pequeña cantidad de datos, o puede ampliarlo para mostrar vistas editables de conjuntos de datos muy grandes.
 El DataGridView se compone básicamente de filas y columnas. Además, cada columna tiene su encabezado, donde se puede cambiar el texto del encabezado. El texto del encabezado se puede cambiar en el diseñador. También se puede cambiar mediante programación. Las barras de desplazamiento verticales y horizontales aparecen automáticamente cada vez que se necesitan. Las barras de desplazamiento se utilizan para desplazarse por las páginas para ver más contenido.
@@ -56,7 +56,8 @@ ToString
 Devuelve un objeto String que contiene el nombre del objeto Component, en caso de que exista. Este método no debe reemplazarse. (Se hereda de Component).
 
  
-                                                 Cuadros de Dialogo
+                                    Cuadros de Dialogo
+
 Un cuadro de dialogo puede usarse para mostrar información textual y permitir a los usuarios tomar decisiones con los botones.
  
 Para formar el cuadro de dialogo se utiliza la siguiente línea de código:
@@ -89,7 +90,7 @@ Advertencia = El cuadro de mensaje muestra un icono de advertencia.
 Información = El cuadro de mensaje muestra un icono de información.
 
  
-                                                       Base de Datos
+                                          Base de Datos
 
 Es un conjunto estructurado de datos que representa entidades y sus interrelaciones además almacena datos con un propósito específico.
 Database Management System (DBMS):
@@ -118,19 +119,22 @@ Actores
 • Desarrolladores:
 • Implementan estas especificaciones como programas
 
-                                        Sistema de gestión de Bases de Datos (SGBD)
+                       Sistema de gestión de Bases de Datos (SGBD)
  
 Un SGBD permite el almacenamiento, manipulación y consulta de datos pertenecientes a una base de datos organizada en uno o varios ficheros.
 El lenguaje conceptual del sistema de gestión permite abordar de manera todas las tareas para el mantenimiento y explotación del sistema de gestión.
+
 En la manipulación de una BD intervienen funciones como:
--	consultar la BD para obtener datos específicos.
--	actualizar la BD para reflejar cambios en el mini mundo.
--	generar informes a partir de los datos. 
+
+- consultar la BD para obtener datos específicos.
+- actualizar la BD para reflejar cambios en el mini mundo.
+- generar informes a partir de los datos. 
+
 La manipulación de la BD consiste en consultar y actualizar los datos.
 Las consultas y actualizaciones se deben especificar con precisión en el lenguaje del sistema de bases de datos antes de que sean procesadas.
 Un SGBD ofrece a los usuarios una representación conceptual de los datos que no incluyen muchos detalles de cómo se almacenan.
 
-Arquitectura
+                                         Arquitectura
 
 Cuando se propuso una arquitectura de tres niveles para los DBMS cuyo objetivo principal era separar la BD física de los programa de aplicación.
 Los tres niveles son:
@@ -151,7 +155,7 @@ El DBA (Administrador de la Base de Datos) es el responsable del control general
 - Definir las políticas de vaciado y recarga.
 - Supervisar el rendimiento.
 
-Arquitectura Cliente-Servidor
+                                  Arquitectura Cliente-Servidor
 
 Realmente no es una arquitectura, ya existía antes de los SGBD, es más bien un concepto que ya se tenía pero que ahora se aplica a los SGBD.
 La idea es ver un sistema de base de datos en dos partes: Cliente y Servidor.
